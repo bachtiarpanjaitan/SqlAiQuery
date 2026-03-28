@@ -1,0 +1,44 @@
+{
+    "name": "btx/sql-ai-query",
+    "description": "PHP package to generate SQL queries using AI based on database schema with conversation context.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["ai", "sql", "query", "openai", "grok", "chatgpt", "database"],
+    "authors": [
+        {
+            "name": "Bachtiar Panjaitan",
+            "email": "bachtiarpanjaitan0@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "openai-php/client": "*",
+        "ext-json": "*",
+        "ext-pdo": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0",
+        "mockery/mockery": "^1.6"
+    },
+        "autoload": {
+            "psr-4": {
+                "Btx\\SqlAiQuery\\": "src/"
+            }
+        },
+        "autoload-dev": {
+            "psr-4": {
+                "Btx\\SqlAiQuery\\Tests\\": "tests/"
+            }
+        },
+        "scripts": {
+            "test": "vendor/bin/phpunit"
+        },
+        "minimum-stability": "stable",
+        "extra": {
+            "laravel": {
+                "providers": [
+                    "Btx\\SqlAiQuery\\SqlAiQueryServiceProvider"
+                ]
+            }
+        }
+}
