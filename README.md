@@ -1,12 +1,16 @@
 # sql-ai-query
-
+<p align="center">
+    <a href="https://packagist.org/packages/btx/sql-ai-query?"><img src="https://img.shields.io/packagist/dt/btx/sql-ai-query?style=flat-square" alt="Total Downloads"></a>
+    <a href="https://packagist.org/packages/btx/sql-ai-query"><img src="https://img.shields.io/packagist/v/btx/sql-ai-query?style=flat-square" alt="Latest Stable Version"></a>
+    <a href="https://packagist.org/packages/btx/sql-ai-query"><img src="https://img.shields.io/packagist/l/btx/sql-ai-query?style=flat-square" alt="License"></a>
+</p>
 > Generate SQL queries from natural language using **ChatGPT** or **Grok**, with full conversation context support.
 
 ---
 
 ## Features
 
-- 🤖 **Multi-provider** — OpenAI (GPT-4o, GPT-4, GPT-3.5-turbo) **and** xAI Grok (grok-3) via the same `openai-php/client` package  
+- 🤖 **Multi-provider** — OpenAI (GPT-4o, GPT-4, GPT-3.5-turbo), xAI Grok (grok-3) **and** Custom Provider via the same `openai-php/client` package  
 - 📝 **Conversation context** — every exchange is saved so the AI understands follow-up questions  
 - 🗄️ **Auto schema extraction** — introspect MySQL, PostgreSQL, or SQLite via PDO, or supply a PHP array / raw DDL  
 - 🧱 **Fluent builder API** — compose your generator in one readable chain  
